@@ -1,6 +1,6 @@
 # Graph Homomorphism Inequalities via Entropy and Transport
 
-Lean companion to the English draft of 26 December 2026. The paper was initiated and coordinated by Ruonan Li and Chuandong Xu. The proofs and formalization were developed using AI. The support files contain the required finite entropy, measure, graph and kernel arguments developed for these and related proofs. Mathlib and its dependencies are obtained separately under their own terms.
+Lean companion to the English draft of 26 December 2026. The paper was initiated and coordinated by Ruonan Li and Chuandong Xu. The proofs and formalization were developed using AI. The support files contain the required finite entropy, measure, graph and kernel arguments. Mathlib and its dependencies are obtained separately under their own terms.
 
 ## Reproduction
 
@@ -40,3 +40,9 @@ Import `Papers.EntropyTransport`. The entry point checks 30 statements and print
 The proof of the order bound pads a fixed graph by isolates. The exact-type estimates, projection to the labels, common test distribution, information limit, independent potentials, and conditioning on the switches use the arguments of the paper. The empirical tests in Section 3 use the stated radius and run over all positive lengths. The formalization uses natural logarithms throughout, including the switch calculation. For the graphon replacement bound it passes from finite kernel integration to simultaneous approximation. For support rigidity it uses ordered pinned marginals and inclusion-exclusion.
 
 For Theorem 9 the forward argument iterates the transport, takes a limit and derives uniformity of the image edge. The proof derives the norm axioms from the mixed inequality. In the other direction it proves the needed finite rectangular inequality directly. The triangle inequality for symmetric kernels is applied to powers of finite blocks. A further tensor factor at an edge maximizing the ratio of the two orientations aligns all the inequalities and cancels in the logarithmic average. The general results cited for rectangular kernels are not taken as hypotheses. The scope is the stated graph comparisons and proofs, excluding the historical discussion and general characterizations cited for context.
+
+## Version and license
+
+The `v1.0.0` tag corresponds to the first version of this paper proposed for Hexagon. The verification covers the statements and proof steps identified above.
+
+The original Lean sources, build configuration and documentation in this repository are licensed under the [Apache License, Version 2.0](LICENSE). The manuscript is outside the scope of this license. Lean, Mathlib and other dependencies obtained during the build retain their own licenses.
